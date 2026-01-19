@@ -6,7 +6,7 @@ interface MainProps {
 
 const MainComponent = ({ children }: MainProps) => {
   return (
-    <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-10 px-10 bg-emerald-100 dark:bg-black sm:items-start">
+    <main className="w-full p-10 h-auto md:h-screen md:overflow-y-auto md:w-3/5 no-scrollbar">
       {children}
     </main>
   );
